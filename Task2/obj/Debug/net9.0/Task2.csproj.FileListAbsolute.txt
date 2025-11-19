@@ -1,0 +1,15 @@
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\bin\Debug\net9.0\Task2.exe
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\bin\Debug\net9.0\Task2.deps.json
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\bin\Debug\net9.0\Task2.runtimeconfig.json
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\bin\Debug\net9.0\Task2.dll
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\bin\Debug\net9.0\Task2.pdb
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.sourcelink.json
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.dll
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\refint\Task2.dll
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.pdb
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\Task2.genruntimeconfig.cache
+C:\Users\karuna\OneDrive\Desktop\ApplicationWorkshop3\Wokshop4\Workshop4\Task2\obj\Debug\net9.0\ref\Task2.dll
